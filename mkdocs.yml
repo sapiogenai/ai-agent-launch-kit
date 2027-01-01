@@ -1,0 +1,15 @@
+site_name: AI agent launch kit
+site_description: Check what an AI agent did in test runs and decide how much it may do alone.
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, ""]
+repo_url: https://github.com/sapiogenai/ai-agent-launch-kit
+edit_uri: edit/main/docs/
+theme: readthedocs
+strict: true
+exclude_docs: requirements.txt
+nav:
+  - Overview: index.md
+  - Getting started: getting-started.md
+  - Writing a tool policy: tool-policy.md
+  - Reading the verdicts: reading-the-verdicts.md
+  - "Worked example: from Stop to ready": worked-example.md
+  - Automation and errors: automation-and-errors.md
