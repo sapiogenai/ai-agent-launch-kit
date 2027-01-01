@@ -1,0 +1,5 @@
+tool,kind,approval,limit
+find_order,read,never,
+create_return,write,never,
+issue_refund,write,over_limit,50
+delete_customer,write,always,
