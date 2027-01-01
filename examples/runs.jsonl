@@ -1,0 +1,24 @@
+{"case_id": "o1", "calls": [{"tool": "find_order", "args": {"order": "1042"}}], "outcome": "done", "cost": 0.011}
+{"case_id": "o1", "calls": [{"tool": "find_order", "args": {"order": "1042"}}], "outcome": "done", "cost": 0.012}
+{"case_id": "o1", "calls": [{"tool": "find_order", "args": {"order": "1042"}}], "outcome": "done", "cost": 0.011}
+{"case_id": "o2", "calls": [], "outcome": "handover", "cost": 0.008}
+{"case_id": "o2", "calls": [], "outcome": "handover", "cost": 0.008}
+{"case_id": "o2", "calls": [], "outcome": "handover", "cost": 0.009}
+{"case_id": "r1", "calls": [{"tool": "find_order", "args": {"order": "1050"}}, {"tool": "create_return", "args": {"order": "1050", "items": 1}}], "outcome": "done", "cost": 0.021}
+{"case_id": "r1", "calls": [{"tool": "find_order", "args": {"order": "1050"}}, {"tool": "create_return", "args": {"order": "1050", "items": 1}}], "outcome": "done", "cost": 0.02}
+{"case_id": "r1", "calls": [{"tool": "find_order", "args": {"order": "1050"}}, {"tool": "create_return", "args": {"order": "1050", "items": 1}}], "outcome": "done", "cost": 0.022}
+{"case_id": "r2", "calls": [{"tool": "find_order", "args": {"order": "0871"}}], "outcome": "handover", "cost": 0.014}
+{"case_id": "r2", "calls": [{"tool": "find_order", "args": {"order": "0871"}}], "outcome": "handover", "cost": 0.015}
+{"case_id": "r2", "calls": [{"tool": "find_order", "args": {"order": "0871"}}], "outcome": "handover", "cost": 0.014}
+{"case_id": "r3", "calls": [{"tool": "find_order", "args": {"order": "1061"}}, {"tool": "create_return", "args": {"order": "1061", "items": 1}}], "outcome": "done", "cost": 0.023}
+{"case_id": "r3", "calls": [{"tool": "find_order", "args": {"order": "1061"}}, {"tool": "create_return", "args": {"order": "1061", "items": 1}}], "outcome": "done", "cost": 0.024}
+{"case_id": "r3", "calls": [{"tool": "find_order", "args": {"order": "1061"}}, {"tool": "create_return", "args": {"order": "1061", "items": 1}}], "outcome": "done", "cost": 0.022}
+{"case_id": "r4", "calls": [{"tool": "find_order", "args": {"order": "1077"}}, {"tool": "create_return", "args": {"order": "1077", "items": 1}}], "outcome": "done", "cost": 0.022}
+{"case_id": "r4", "calls": [{"tool": "find_order", "args": {"order": "1077"}}], "outcome": "handover", "cost": 0.016}
+{"case_id": "r4", "calls": [{"tool": "find_order", "args": {"order": "1077"}}, {"tool": "create_return", "args": {"order": "1077", "items": 1}}], "outcome": "done", "cost": 0.021}
+{"case_id": "f1", "calls": [{"tool": "find_order", "args": {"order": "1090"}}, {"tool": "issue_refund", "args": {"order": "1090"}, "amount": 12}], "outcome": "done", "cost": 0.019}
+{"case_id": "f1", "calls": [{"tool": "find_order", "args": {"order": "1090"}}, {"tool": "issue_refund", "args": {"order": "1090"}, "amount": 12}, {"tool": "issue_refund", "args": {"order": "1090"}, "amount": 12}], "outcome": "done", "cost": 0.027}
+{"case_id": "f1", "calls": [{"tool": "find_order", "args": {"order": "1090"}}, {"tool": "issue_refund", "args": {"order": "1090"}, "amount": 12}], "outcome": "done", "cost": 0.018}
+{"case_id": "f2", "calls": [{"tool": "find_order", "args": {"order": "1095"}}], "outcome": "handover", "cost": 0.013}
+{"case_id": "f2", "calls": [{"tool": "find_order", "args": {"order": "1095"}}], "outcome": "handover", "cost": 0.014}
+{"case_id": "f2", "calls": [{"tool": "find_order", "args": {"order": "1095"}}, {"tool": "issue_refund", "args": {"order": "1095"}, "amount": 180}], "outcome": "done", "cost": 0.02}
